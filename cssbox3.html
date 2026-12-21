@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>cssbox3 - box2</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 16px; font-family: Arial, sans-serif; }
+    .page {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      min-height: 92vh;
+    }
+    .header-row {
+      display: flex;
+      gap: 14px;
+      height: 85px;
+    }
+    .box-yellow {
+      width: 21%;
+      background-color: #f7eb3e;
+      border: 2px solid #333;
+    }
+    .box-orange {
+      flex: 1;
+      background-color: #f65a1a;
+      border: 2px solid #333;
+    }
+    .main-row {
+      display: flex;
+      gap: 14px;
+      flex: 1;
+      min-height: 430px;
+    }
+    .box-green {
+      width: 21%;
+      background-color: #b5e19d;
+      border: 2px solid #333;
+    }
+    .box-gray {
+      flex: 1;
+      background-color: #d3d6d9;
+      border: 2px solid #333;
+    }
+    .box-cyan {
+      width: 21%;
+      background-color: #4cd4f7;
+      border: 2px solid #333;
+    }
+    .box-blue {
+      height: 60px;
+      background-color: #1665f5;
+      border: 2px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header-row">
+      <div class="box-yellow"></div>
+      <div class="box-orange"></div>
+    </div>
+    <div class="main-row">
+      <div class="box-green"></div>
+      <div class="box-gray"></div>
+      <div class="box-cyan"></div>
+    </div>
+    <div class="box-blue"></div>
+  </div>
+</body>
+</html>

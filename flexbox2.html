@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox Layout 2 (Gambar 6)</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; min-height: 100vh; display: flex; flex-direction: column; }
+    header, footer {
+      background-color: #ece68a;
+      padding: 24px;
+      font-size: 1.2rem;
+    }
+    .container {
+      display: flex;
+      flex: 1;
+      min-height: 360px;
+    }
+    article {
+      flex: 1;
+      background-color: #ffffff;
+      padding: 24px;
+      font-size: 1.2rem;
+    }
+    aside {
+      width: 220px;
+      background-color: #ffb8d2;
+      padding: 24px;
+      font-size: 1.2rem;
+    }
+    nav {
+      width: 200px;
+      background-color: #00cfcf;
+      padding: 24px;
+      font-size: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>Header</header>
+  <div class="container">
+    <article>Article</article>
+    <aside>Aside</aside>
+    <nav>Nav</nav>
+  </div>
+  <footer>Footer</footer>
+</body>
+</html>

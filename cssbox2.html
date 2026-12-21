@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>cssbox2 - box1b</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 20px; font-family: Arial, sans-serif; }
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .top-bar {
+      height: 95px;
+      background-color: #b5e19d;
+      border: 2px solid #333;
+    }
+    .content {
+      display: flex;
+      gap: 20px;
+    }
+    .left-col {
+      width: 160px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      flex-shrink: 0;
+    }
+    .yellow-box {
+      height: 155px;
+      background-color: #f7eb3e;
+      border: 2px solid #333;
+    }
+    .right-col {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .orange-box {
+      height: 155px;
+      background-color: #f65a1a;
+      border: 2px solid #333;
+    }
+    .cyan-box {
+      height: 155px;
+      background-color: #4cd4f7;
+      border: 2px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="top-bar"></div>
+    <div class="content">
+      <div class="left-col">
+        <div class="yellow-box"></div>
+        <div class="yellow-box"></div>
+      </div>
+      <div class="right-col">
+        <div class="orange-box"></div>
+        <div class="cyan-box"></div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
